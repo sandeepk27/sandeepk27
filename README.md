@@ -58,12 +58,12 @@ I am documenting my journey from Spark fundamentals to production-ready data eng
 Here are a few snapshots of my coding activity and milestones.
 
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-winning.vercel.app/?username=sandeepk27&theme=onedark&no-frame=true&row=1&column=6" alt="GitHub profile trophies" /></a>
+  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-trophies.vercel.app/?username=sandeepk27&theme=onedark&no-frame=true&row=1&column=6" alt="GitHub profile trophies" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/sandeepk27/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=sandeepk27&show_icons=true&locale=en&layout=compact&theme=dark" alt="Most used languages" /></a>
-  <a href="https://github.com/sandeepk27/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api?username=sandeepk27&show_icons=true&locale=en&title_color=green&icon_color=bb2acf&text_color=daf7dc&bg_color=151515" alt="GitHub statistics" /></a>
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sandeepk27&theme=github_dark" alt="Most used languages" /></a>
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sandeepk27&theme=github_dark" alt="GitHub statistics" /></a>
 </p>
 
 <p align="center">
